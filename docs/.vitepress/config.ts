@@ -122,6 +122,7 @@ function sidebar() {
     {
       text: 'Notes',
       items: [
+        { text: '没有银弹', link: '/posts/notes/没有银弹' },
         { text: 'React', link: '/posts/notes/React' },
         { text: 'TS', link: '/posts/notes/ts' },
         { text: 'JS', link: '/posts/notes/js' },
