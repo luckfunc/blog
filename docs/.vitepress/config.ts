@@ -71,6 +71,12 @@ function sidebar() {
       ]
     },
     {
+      text: '2026年终总结',
+      items: [
+        { text: '我的2026', link: '/posts/2026-年终总结' },
+      ]
+    },
+    {
       text: '2025年终总结',
       items: [
         { text: '2025今年计划', link: '/posts/2025-今年计划' },
